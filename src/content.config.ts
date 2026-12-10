@@ -44,6 +44,7 @@ const writing = defineCollection({
         "completion",
         "feedback",
         "provider",
+        "reporting",
       ]),
     })
     .superRefine((article, context) => {
